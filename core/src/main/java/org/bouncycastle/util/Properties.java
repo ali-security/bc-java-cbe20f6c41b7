@@ -87,6 +87,16 @@ public class Properties
      */
     public static final String PBE_MAX_SCRYPT_MEMORY = "org.bouncycastle.pbe.max_scrypt_memory";
 
+    /**
+     * If set to "true", the BC CertPath validator and the org.bouncycastle.x509.PKIXCertPathReviewer
+     * will attempt to download CRLs over the network using URIs from each certificate's CRL
+     * Distribution Points extension when no CRL store on the supplied PKIXParameters can satisfy
+     * the lookup - the reviewer only for a certificate whose issuer chain verified back to a trust
+     * anchor. Default (unset / "false") preserves the behaviour of relying entirely on
+     * caller-supplied CertStore / PKIXCRLStore registrations. Read via {@link #isOverrideSet(String)}.
+     */
+    public static final String X509_ENABLE_CRLDP = "org.bouncycastle.x509.enableCRLDP";
+
     private Properties()
     {
     }

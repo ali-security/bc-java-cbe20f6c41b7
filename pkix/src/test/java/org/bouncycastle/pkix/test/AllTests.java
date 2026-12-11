@@ -23,6 +23,7 @@ public class AllTests
         suite.addTestSuite(CheckerTest.class);
         suite.addTestSuite(RevocationTest.class);
         suite.addTestSuite(PKIXCertPathReviewerCrlSelectionTest.class);
+        suite.addTestSuite(PKIXCertPathReviewerCrlDistPointTest.class);
 
         return new BCTestSetup(suite);
     }
